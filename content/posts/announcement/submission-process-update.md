@@ -4,7 +4,7 @@ date: 2026-12-25
 description: "因安全风险暂停由 GitHub Issue 触发的自动投稿发布流程。"
 categories: ["公告"]
 tags: ["公告", "投稿", "安全"]
-author: "化学联合协会"
+author: "Xingyuan55"
 draft: false
 ---
 
